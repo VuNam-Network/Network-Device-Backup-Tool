@@ -1,0 +1,26 @@
+# Virtual environments
+.venv
+venv
+ENV
+env
+
+# Python bytecode and cache
+__pycache__
+.pyc
+.pyo
+.pyd
+
+# IDE settings
+.idea
+.vscode
+.swp
+.swo
+
+# Project logs
+.log
+
+# Local data and sensitive files
+backup_configs
+.xlsx
+.xls
+.csv

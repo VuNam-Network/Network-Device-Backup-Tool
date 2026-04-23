@@ -1,0 +1,1442 @@
+2026-04-23 00:08:11,080 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:08:13,143 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:08:13,143 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:08:13,144 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:08:13,144 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:08:13,145 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:08:13,145 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:08:13,992 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:08:14,006 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:08:16,100 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 'SSHNetmikoClient' object has no attribute 'device_type'
+2026-04-23 00:08:16,110 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:08:16,125 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 'SSHNetmikoClient' object has no attribute 'device_type'
+2026-04-23 00:08:16,125 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:08:17,023 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:08:18,910 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 'SSHNetmikoClient' object has no attribute 'device_type'
+2026-04-23 00:08:18,919 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:08:26,138 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:08:28,923 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:14:06,252 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:14:10,115 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:14:10,115 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:14:10,116 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:14:10,116 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:14:10,118 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:14:10,118 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:14:11,037 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:14:11,038 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:16:13,463 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:16:16,253 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:16:16,253 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:16:16,254 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:16:16,254 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:16:16,255 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:16:16,255 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:16:17,150 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:16:17,182 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:16:21,374 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:16:21,382 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:16:21,422 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:16:21,430 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:16:22,275 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:16:26,546 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:16:26,554 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:16:31,432 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:16:36,566 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:25:43,139 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:25:46,143 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:25:46,143 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:25:46,144 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:25:46,144 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:25:46,145 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:25:46,145 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:25:47,049 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:25:47,063 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:25:51,259 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration [Errno 2] No such file or directory: 'backup\\HNI-MC02\\HNI-MC02_10.10.10.2_config.txt'
+2026-04-23 00:25:51,267 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:25:51,418 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration [Errno 2] No such file or directory: 'backup\\HNI-MC01\\HNI-MC01_10.10.10.10_config.txt'
+2026-04-23 00:25:51,423 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:25:52,194 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:25:56,343 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration [Errno 2] No such file or directory: 'backup\\HNI-MC03\\HNI-MC03_10.10.10.3_config.txt'
+2026-04-23 00:25:56,344 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:26:01,433 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:26:06,347 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:27:09,000 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:27:10,473 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:27:10,473 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:27:10,474 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:27:10,474 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:27:10,475 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:27:10,475 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:27:11,379 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:27:11,381 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:27:15,656 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration [Errno 2] No such file or directory: 'backup\\HNI-MC01\\HNI-MC01_10.10.10.10_config'
+2026-04-23 00:27:15,662 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:27:15,703 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration [Errno 2] No such file or directory: 'backup\\HNI-MC02\\HNI-MC02_10.10.10.2_config'
+2026-04-23 00:27:15,709 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:27:16,565 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:27:20,720 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration [Errno 2] No such file or directory: 'backup\\HNI-MC03\\HNI-MC03_10.10.10.3_config'
+2026-04-23 00:27:20,730 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:27:25,711 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:27:30,746 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:31:04,767 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:31:06,252 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:31:06,252 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:31:06,252 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:31:06,252 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:31:06,253 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:31:06,254 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:31:07,154 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:31:07,178 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:31:11,605 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:31:11,612 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:31:11,683 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:31:11,690 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:31:12,503 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:31:16,764 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:31:16,774 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:31:21,701 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:31:26,775 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:32:14,987 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:32:16,354 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:32:16,354 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:32:16,355 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:32:16,355 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:32:16,356 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:32:16,356 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:32:17,256 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:32:17,266 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:32:21,532 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:32:21,540 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:32:21,721 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:32:21,731 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:32:22,449 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:32:26,631 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:32:26,640 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:32:31,733 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:32:36,648 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:35:28,848 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:35:30,345 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:35:30,345 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:35:30,346 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:35:30,346 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:35:30,347 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:35:30,347 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:35:31,232 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:35:31,261 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:35:34,791 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:35:34,791 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:35:34,806 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:35:34,807 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:35:35,681 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:35:39,126 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:35:39,135 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:35:44,814 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:35:49,149 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:39:52,366 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:39:53,855 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:39:53,855 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:39:53,856 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:39:53,856 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:39:53,857 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:39:53,857 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:39:54,761 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:39:54,765 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:39:58,303 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:39:58,312 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:39:58,429 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:39:58,430 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:39:59,250 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:40:02,777 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 3
+2026-04-23 00:40:02,786 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:40:08,446 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:40:12,802 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:47:10,605 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:47:12,227 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:47:12,227 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:47:12,228 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:47:12,228 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:47:12,229 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:47:12,229 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:47:13,135 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:47:13,135 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:47:16,653 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:47:16,743 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:47:17,570 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:47:21,019 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:47:26,754 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:47:31,027 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:54:05,265 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:54:06,809 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:54:06,809 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:54:06,810 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:54:06,810 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:54:06,811 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:54:06,811 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:54:07,719 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:54:07,744 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:54:12,173 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:54:12,423 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:54:13,061 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:54:17,366 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:54:22,434 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:54:27,380 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:57:47,564 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:57:49,200 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:57:49,200 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:57:49,200 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:57:49,200 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:57:49,201 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:57:49,202 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:57:50,157 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:57:50,170 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:57:54,486 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:57:54,610 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:57:55,394 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:57:59,683 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:58:04,623 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:58:09,698 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:58:51,815 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 00:58:53,222 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 00:58:53,222 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 00:58:53,223 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 00:58:53,223 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 00:58:53,224 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 00:58:53,224 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 00:58:54,101 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 00:58:54,104 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 00:58:58,445 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 00:58:58,452 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 00:58:58,555 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 00:58:59,333 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 00:59:03,596 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 00:59:03,603 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 00:59:08,567 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 00:59:13,608 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:02:29,567 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:02:31,165 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:02:31,165 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:02:31,166 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:02:31,166 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:02:31,167 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:02:31,167 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:02:32,073 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:02:32,086 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:02:36,439 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:02:36,610 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:02:37,352 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:02:41,755 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:02:41,763 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:02:46,624 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:02:51,776 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:06:36,459 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:06:43,285 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:06:43,285 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:06:43,285 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:06:43,285 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:06:43,286 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:06:43,286 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:06:44,187 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:06:44,202 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:06:48,539 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:06:48,647 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:06:49,431 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:06:53,719 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:06:58,655 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:07:03,720 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:07:16,101 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:07:16,101 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:07:16,102 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:07:16,102 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:07:16,102 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:07:16,103 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:07:17,004 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:07:17,021 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:07:21,177 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:07:21,349 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:07:21,350 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:07:22,043 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:07:26,520 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:07:31,354 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:07:36,535 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:34:30,467 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:34:32,212 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:34:32,212 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:34:32,212 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:34:32,212 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:34:32,213 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:34:32,214 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:34:33,101 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:34:33,148 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:34:37,567 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:34:37,613 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:34:38,493 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:34:47,626 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:46:10,198 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:46:18,057 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:46:18,057 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:46:18,058 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:46:18,058 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:46:18,059 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:46:18,059 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:46:18,928 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:46:18,959 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:46:23,264 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:46:23,270 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:46:23,562 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:46:24,153 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:46:28,409 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:46:33,575 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:46:38,410 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:49:45,075 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:49:46,542 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:49:46,542 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:49:46,543 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:49:46,543 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:49:46,545 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:49:46,545 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:49:47,446 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:49:47,473 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:49:51,725 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:49:51,803 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:49:52,606 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:49:56,935 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:50:01,806 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:50:06,952 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:51:28,818 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:51:33,248 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:51:33,248 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:51:33,249 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:51:33,249 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:51:33,250 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:51:34,153 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:51:38,694 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:51:39,618 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:51:43,871 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:51:44,755 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:51:49,057 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:51:49,063 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:51:59,083 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:51:59,089 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:52:09,101 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:52:49,857 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:52:51,202 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:52:51,202 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:52:51,203 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:52:51,203 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:52:51,204 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:52:51,204 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:52:52,135 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:52:52,161 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:52:56,459 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:52:56,465 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:52:56,597 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:52:57,342 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:53:01,683 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:53:06,607 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:53:11,696 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:53:34,610 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:53:37,153 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:53:37,153 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:53:37,154 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:53:37,154 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:53:37,155 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:53:38,034 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:53:42,399 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:53:43,281 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:53:47,306 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:53:48,251 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:53:52,524 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:53:52,531 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:54:02,553 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:54:02,559 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:54:48,962 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:54:50,636 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:54:50,636 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:54:50,637 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:54:50,638 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:54:50,640 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:54:50,640 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:54:51,548 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:54:51,554 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:54:57,564 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:54:57,574 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:54:58,491 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:55:26,323 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:55:27,629 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:55:27,629 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:55:27,630 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:55:27,630 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:55:27,631 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:55:27,631 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:55:28,551 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:55:28,562 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:55:32,969 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_015527_config successful
+2026-04-23 01:55:32,969 - ERROR - [SYSTEM] - Backup failed _path_exists: path should be string, bytes, os.PathLike or integer, not DeviceModel
+2026-04-23 01:55:32,975 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:55:32,983 - ERROR - [SYSTEM] - Backup failed Cannot backup configuration 
+2026-04-23 01:55:32,990 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:55:33,864 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:55:38,105 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_015527_config successful
+2026-04-23 01:55:38,105 - ERROR - [SYSTEM] - Backup failed _path_exists: path should be string, bytes, os.PathLike or integer, not DeviceModel
+2026-04-23 01:55:38,111 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:55:43,003 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:55:48,116 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:57:04,940 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:57:06,540 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:57:06,540 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:57:06,541 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:57:06,541 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:57:06,542 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:57:06,542 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:57:07,464 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:57:07,494 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:57:11,798 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_015706_config successful
+2026-04-23 01:57:11,798 - ERROR - [SYSTEM] - HNI-MC02_10.10.10.2Remote file size and backup file size is different, please check
+2026-04-23 01:57:11,803 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:57:11,906 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_015706_config successful
+2026-04-23 01:57:11,906 - ERROR - [SYSTEM] - HNI-MC01_10.10.10.10Remote file size and backup file size is different, please check
+2026-04-23 01:57:11,912 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:57:12,721 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:57:17,097 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_015706_config successful
+2026-04-23 01:57:17,097 - ERROR - [SYSTEM] - HNI-MC03_10.10.10.3Remote file size and backup file size is different, please check
+2026-04-23 01:57:17,103 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 01:57:23,008 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 01:57:23,008 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:57:28,204 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 01:57:28,204 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:58:28,483 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 01:58:30,228 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 01:58:30,228 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 01:58:30,229 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 01:58:30,229 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 01:58:30,231 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 01:58:30,231 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 01:58:31,210 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 01:58:31,221 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 01:58:45,788 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_015830_config successful
+2026-04-23 01:58:45,799 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_015830_config successful
+2026-04-23 01:59:16,110 - ERROR - [SYSTEM] - HNI-MC02_10.10.10.2Remote file size and backup file size is different, please check
+2026-04-23 01:59:16,111 - ERROR - [SYSTEM] - HNI-MC01_10.10.10.10Remote file size and backup file size is different, please check
+2026-04-23 01:59:16,111 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 01:59:16,111 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 01:59:17,039 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 01:59:26,142 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 01:59:26,151 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 02:00:19,314 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 02:00:20,969 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 02:00:20,969 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 02:00:20,970 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 02:00:20,970 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 02:00:20,972 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 02:00:21,872 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 02:00:36,500 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_020020_config successful
+2026-04-23 02:01:50,807 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 02:01:52,388 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 02:01:52,388 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 02:01:52,389 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 02:01:52,389 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 02:01:52,390 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 02:01:52,390 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 02:01:53,301 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 02:01:53,301 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 02:01:57,759 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_020152_config successful
+2026-04-23 02:01:57,760 - INFO - [SYSTEM] - Backup successful
+2026-04-23 02:01:57,765 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 02:01:57,837 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_020152_config successful
+2026-04-23 02:01:57,838 - INFO - [SYSTEM] - Backup successful
+2026-04-23 02:01:57,843 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 02:01:58,672 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 02:02:02,997 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_020152_config successful
+2026-04-23 02:02:02,998 - INFO - [SYSTEM] - Backup successful
+2026-04-23 02:02:02,998 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 02:02:07,846 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 02:02:13,009 - ERROR - [SYSTEM] - Backup failed Connection timed out
+2026-04-23 02:09:54,364 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 02:09:55,896 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 02:09:55,896 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 02:09:55,897 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 02:09:55,897 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 02:09:55,898 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 02:09:55,898 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 02:09:56,823 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 02:09:56,866 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 02:10:01,223 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_020955_config successful
+2026-04-23 02:10:01,223 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2) Backup successful
+2026-04-23 02:10:01,229 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 02:10:01,331 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_020955_config successful
+2026-04-23 02:10:01,331 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10) Backup successful
+2026-04-23 02:10:01,336 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 02:10:02,107 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 02:10:06,386 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_020955_config successful
+2026-04-23 02:10:06,386 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3) Backup successful
+2026-04-23 02:10:06,391 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 02:10:11,342 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed Connection timed out
+2026-04-23 02:10:16,402 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed Connection timed out
+2026-04-23 02:11:33,935 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 02:11:35,717 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 02:11:35,717 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 02:11:35,735 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 02:11:35,735 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 02:11:35,742 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 02:11:35,743 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 02:11:36,615 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 02:11:36,663 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 02:11:40,922 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_021135_config successful
+2026-04-23 02:11:40,922 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2) Backup successful
+2026-04-23 02:11:40,928 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 02:11:41,046 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed Cannot backup configuration 
+2026-04-23 02:11:41,052 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 02:11:41,836 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 02:11:46,165 - ERROR - [SYSTEM] - HNI-MC03(10.10.10.3) Backup failed Cannot backup configuration 
+2026-04-23 02:11:46,172 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 02:11:51,058 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed Connection timed out
+2026-04-23 02:11:56,196 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed Connection timed out
+2026-04-23 02:15:01,673 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 02:15:03,367 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 02:15:03,367 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 02:15:03,368 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 02:15:03,368 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 02:15:03,369 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 02:15:03,369 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 02:15:04,258 - INFO - [SYSTEM] - Connect to HNI-MC02(10.10.10.2) success
+2026-04-23 02:15:04,279 - INFO - [SYSTEM] - Connect to HNI-MC01(10.10.10.10) success
+2026-04-23 02:15:08,755 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_021503_config successful
+2026-04-23 02:15:08,755 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2) Backup successful
+2026-04-23 02:15:08,761 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 02:15:08,803 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_021503_config successful
+2026-04-23 02:15:08,803 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10) Backup successful
+2026-04-23 02:15:08,809 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 02:15:09,671 - INFO - [SYSTEM] - Connect to HNI-MC03(10.10.10.3) success
+2026-04-23 02:15:14,010 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_021503_config successful
+2026-04-23 02:15:14,010 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3) Backup successful
+2026-04-23 02:15:14,011 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 02:15:18,811 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed Connection timed out
+2026-04-23 02:15:24,020 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed Connection timed out
+2026-04-23 11:31:13,346 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 11:31:15,923 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 11:31:15,923 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 11:31:15,923 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 11:31:15,924 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 11:31:15,925 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 11:31:15,925 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 11:31:16,867 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 11:31:16,867 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 11:31:17,664 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 11:31:17,690 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 11:31:18,348 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 11:31:18,411 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 11:31:19,117 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 11:31:19,141 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 11:31:21,299 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_113115_config successful
+2026-04-23 11:31:21,300 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 11:31:21,323 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 11:31:21,457 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 11:31:21,479 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 11:31:22,205 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 11:31:22,932 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 11:31:23,605 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 11:31:24,281 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 11:31:26,543 - ERROR - [SYSTEM] - HNI-MC03(10.10.10.3) Backup failed: Cannot transfer file 
+2026-04-23 11:31:26,565 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 11:31:31,483 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 11:31:36,567 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 11:31:41,226 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 11:31:41,226 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 11:31:41,226 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 11:31:41,226 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 11:31:41,228 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 11:31:42,130 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 11:31:42,792 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 11:31:43,478 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 11:31:44,125 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 11:31:46,419 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_113141_config successful
+2026-04-23 11:31:46,420 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 11:31:46,442 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 11:31:47,349 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 11:31:48,023 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 11:31:48,696 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 11:31:49,379 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 11:31:51,544 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_113141_config successful
+2026-04-23 11:31:51,545 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 11:31:51,567 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 11:31:52,427 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 11:31:53,118 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 11:31:53,817 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 11:31:54,519 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 11:31:56,772 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_113141_config successful
+2026-04-23 11:31:56,772 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 11:31:56,795 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 11:32:06,802 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 11:32:06,807 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 11:32:16,826 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 11:32:48,486 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 11:32:51,239 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 11:32:51,240 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 11:32:51,240 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 11:32:51,240 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 11:32:51,241 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 11:32:51,241 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 11:32:51,242 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 11:32:51,242 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 11:32:52,144 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 11:32:52,144 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 11:32:52,843 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 11:32:52,868 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 11:32:53,539 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 11:32:53,617 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 11:32:54,281 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 11:32:54,291 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 11:32:56,578 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_113251_config successful
+2026-04-23 11:32:56,578 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 11:32:56,601 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 11:32:56,601 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 11:32:56,688 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_113251_config successful
+2026-04-23 11:32:56,688 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 11:32:56,711 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 11:32:56,711 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 11:32:57,496 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 11:32:58,143 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 11:32:58,815 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 11:32:59,412 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 11:33:01,726 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_113251_config successful
+2026-04-23 11:33:01,726 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 11:33:01,748 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 11:33:01,748 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 11:33:06,726 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 11:33:11,774 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 11:36:25,471 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 11:36:27,120 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 11:36:27,121 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 11:36:27,121 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 11:36:27,121 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 11:36:27,123 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 11:36:27,124 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 11:36:27,124 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 11:36:28,052 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 11:36:28,058 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 11:36:28,058 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 11:36:28,675 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 11:36:28,695 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 11:36:28,701 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 11:36:29,344 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 11:36:29,365 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 11:36:29,370 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 11:36:30,060 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 11:36:30,080 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 11:36:30,086 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 11:36:32,246 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_113627_config successful
+2026-04-23 11:36:32,246 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 11:36:32,261 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_113627_config successful
+2026-04-23 11:36:32,261 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 11:36:32,355 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_113627_config successful
+2026-04-23 11:36:32,355 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 11:36:37,136 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 11:36:37,136 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 14:47:07,615 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 14:47:09,680 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:47:09,680 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:47:09,681 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:47:09,681 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:47:09,682 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 14:47:09,682 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 14:47:09,683 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 14:47:09,683 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 14:47:10,576 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 14:47:10,576 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 14:47:11,177 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 14:47:11,287 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 14:47:11,777 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 14:47:11,939 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 14:47:12,469 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 14:47:12,585 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 14:47:14,563 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_144709_config successful
+2026-04-23 14:47:14,563 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 14:47:14,734 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 14:47:31,159 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:47:31,160 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:47:31,160 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:47:31,160 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:47:38,645 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:47:38,645 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:47:38,645 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:47:38,645 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:49:30,460 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 14:49:32,283 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:49:32,283 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:49:32,284 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:49:32,284 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:49:32,285 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 14:49:32,285 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 14:49:32,285 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 14:49:32,285 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 14:49:33,181 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 14:49:33,181 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 14:49:33,782 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 14:49:33,912 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 14:49:34,407 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 14:49:34,483 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 14:49:35,135 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 14:49:35,181 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 14:49:37,221 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_144932_config successful
+2026-04-23 14:49:37,222 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 14:49:37,243 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Stop
+2026-04-23 14:49:37,244 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Stop
+2026-04-23 14:49:37,244 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 14:49:37,364 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_144932_config successful
+2026-04-23 14:49:37,364 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 14:49:40,655 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:49:40,655 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:49:40,656 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:49:40,656 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:49:40,657 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Stop
+2026-04-23 14:49:40,657 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Stop
+2026-04-23 14:49:40,657 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Stop
+2026-04-23 14:49:40,657 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Stop
+2026-04-23 14:49:40,657 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 14:51:18,804 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 14:51:21,974 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:51:21,974 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:51:21,974 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:51:21,975 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:51:21,975 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 14:51:21,975 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 14:51:22,875 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 14:51:23,500 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 14:51:24,152 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 14:51:24,918 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 14:51:27,059 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_145121_config successful
+2026-04-23 14:51:27,059 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 14:51:27,081 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Stop
+2026-04-23 14:51:27,081 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Stop
+2026-04-23 14:51:27,081 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Stop
+2026-04-23 14:51:27,081 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 14:51:30,071 - INFO - [SYSTEM] - Action type is BACKUP
+2026-04-23 14:51:30,071 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 14:51:30,072 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 14:51:30,072 - INFO - [SYSTEM] - Start to BACKUP device 
+2026-04-23 14:51:30,073 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC01(10.10.10.10)
+2026-04-23 14:51:30,073 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 14:51:30,954 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 14:51:31,683 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 14:51:32,334 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 14:51:32,998 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 14:51:35,164 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 14:51:35,186 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC02(10.10.10.2)
+2026-04-23 14:51:35,186 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 14:51:36,053 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 14:51:36,654 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 14:51:37,303 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 14:51:37,930 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 14:51:39,979 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_145130_config successful
+2026-04-23 14:51:39,979 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 14:51:40,000 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC03(10.10.10.3)
+2026-04-23 14:51:40,000 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 14:51:40,889 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 14:51:41,593 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 14:51:42,244 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 14:51:42,923 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 14:51:44,959 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_145130_config successful
+2026-04-23 14:51:44,960 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 14:51:44,981 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC04(10.10.10.4)
+2026-04-23 14:51:44,981 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 14:51:54,995 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 14:51:55,001 - INFO - [SYSTEM] - Start to BACKUP device HNI-MC05(10.10.10.5)
+2026-04-23 14:51:55,001 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 14:52:05,014 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 15:19:33,888 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 15:19:53,196 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 15:19:53,196 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 15:19:53,197 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 15:19:53,197 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 15:19:53,198 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 15:19:54,040 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 15:19:54,767 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 15:19:55,407 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 15:19:56,118 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 15:19:58,274 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_151953_config successful
+2026-04-23 15:19:58,274 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 15:19:58,297 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 15:19:58,297 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 15:19:59,150 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 15:19:59,828 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 15:20:00,505 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 15:20:01,159 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 15:20:03,281 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_151953_config successful
+2026-04-23 15:20:03,282 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 15:20:03,304 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 15:20:03,305 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 15:20:04,191 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 15:20:04,895 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 15:20:05,545 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 15:20:06,144 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 15:20:08,296 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_151953_config successful
+2026-04-23 15:20:08,296 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 15:20:08,319 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 15:20:08,319 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 15:20:18,343 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 15:20:18,351 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 15:20:18,351 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 15:20:28,354 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 15:21:48,059 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 15:21:51,939 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 15:21:51,940 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 15:21:51,940 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 15:21:51,941 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 15:21:51,941 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 15:21:51,941 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 15:21:51,942 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 15:21:51,942 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 15:21:51,942 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 15:21:51,942 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 15:21:51,943 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 15:21:51,943 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 15:21:51,943 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 15:21:52,831 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 15:21:52,860 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 15:21:52,876 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 15:21:53,457 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 15:21:53,477 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 15:21:53,487 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 15:21:54,103 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 15:21:54,109 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 15:21:54,139 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 15:21:54,820 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 15:21:54,826 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 15:21:54,845 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 15:21:56,968 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_152151_config successful
+2026-04-23 15:21:56,969 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 15:21:57,000 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_152151_config successful
+2026-04-23 15:21:57,000 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 15:21:57,224 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_152151_config successful
+2026-04-23 15:21:57,224 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 15:22:01,972 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 15:22:01,972 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 15:23:25,635 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 15:35:53,724 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 15:35:53,724 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 15:35:58,673 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 15:36:00,321 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 15:36:00,322 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 15:36:00,322 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 15:36:00,324 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 15:36:00,324 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 15:36:00,324 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 15:36:00,324 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 15:36:01,179 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 15:36:01,200 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 15:36:01,779 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 15:36:01,918 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 15:36:02,405 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 15:36:02,560 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 15:36:03,146 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 15:36:03,222 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 15:36:05,207 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_153600_config successful
+2026-04-23 15:36:05,207 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 15:36:05,229 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 15:36:05,230 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 15:36:05,431 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_153600_config successful
+2026-04-23 15:36:05,431 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 15:36:05,453 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 15:36:05,453 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 15:36:06,087 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 15:36:06,686 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 15:36:07,284 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 15:36:07,858 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 15:36:10,021 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_153600_config successful
+2026-04-23 15:36:10,021 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 15:36:10,044 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 15:36:10,044 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 15:36:15,468 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 15:36:20,058 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 15:40:01,892 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 15:40:03,702 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 15:40:03,703 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 15:40:03,703 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 15:40:03,704 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 15:40:03,704 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 15:40:03,704 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 15:40:03,705 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 15:40:04,610 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 15:40:04,626 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 15:40:05,450 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 15:40:05,573 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 15:40:06,127 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 15:40:06,224 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 15:40:06,867 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 15:40:06,880 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 15:40:08,934 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_154003_config successful
+2026-04-23 15:40:08,935 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 15:40:08,957 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 15:40:08,957 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 15:40:09,059 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_154003_config successful
+2026-04-23 15:40:09,060 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 15:40:09,084 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 15:40:09,084 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 15:40:09,863 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 15:40:10,453 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 15:40:11,079 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 15:40:11,654 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 15:40:13,806 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_154003_config successful
+2026-04-23 15:40:13,807 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 15:40:13,828 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 15:40:13,829 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 15:40:19,086 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 15:40:23,834 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:00:44,570 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:00:46,861 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:00:46,862 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:00:46,862 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:00:46,865 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:00:46,865 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:00:46,866 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:00:46,866 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:00:47,794 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:00:47,863 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:00:48,578 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:00:48,584 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:00:49,248 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:00:49,280 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:00:50,013 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:00:50,013 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:00:52,311 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180046_config successful
+2026-04-23 18:00:52,311 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:00:52,334 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:00:52,334 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:00:52,389 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_180046_config successful
+2026-04-23 18:00:52,389 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:00:52,431 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:00:52,432 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:00:53,229 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:00:53,979 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:00:54,653 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:00:55,329 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:00:57,492 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_180046_config successful
+2026-04-23 18:00:57,498 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:00:57,515 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 18:01:02,440 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:01:47,899 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:01:49,700 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:01:49,701 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:01:49,701 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:01:49,702 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:01:49,702 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:01:49,702 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:01:49,702 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:01:50,604 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:01:50,621 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:01:51,304 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:01:51,352 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:01:52,007 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:01:52,019 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:01:52,776 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:01:52,776 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:01:55,082 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180149_config successful
+2026-04-23 18:01:55,083 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:01:55,105 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Stop
+2026-04-23 18:01:55,106 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Stop
+2026-04-23 18:01:55,106 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 18:01:55,130 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 18:02:01,820 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:02:01,821 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:02:01,821 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:02:01,822 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:02:01,822 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:02:01,822 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:02:01,822 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:02:02,703 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:02:02,737 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:02:03,635 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:02:03,717 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:02:03,863 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:02:03,864 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:02:03,864 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:02:03,865 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:02:03,865 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:02:03,865 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:02:03,865 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:02:04,331 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:02:04,472 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:02:05,318 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:02:05,527 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:02:06,120 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:02:06,338 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:02:06,371 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:02:06,372 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:02:06,372 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:02:06,373 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:02:06,373 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:02:06,373 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:02:06,373 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:02:08,366 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180203_config successful
+2026-04-23 18:02:08,366 - ERROR - [SYSTEM] - HNI-MC02(10.10.10.2)  Remote file size and backup file size is different, please check
+2026-04-23 18:02:08,383 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:02:08,432 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:02:08,432 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_180203_config successful
+2026-04-23 18:02:08,432 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:02:08,432 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10)  Remote file size and backup file size is different, please check
+2026-04-23 18:02:08,455 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:02:08,488 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:02:08,494 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:02:09,228 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:02:09,253 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:02:09,552 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:02:10,024 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:02:10,045 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:02:10,111 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:02:10,220 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:02:10,927 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:02:10,938 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:02:11,556 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:02:11,633 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:02:11,694 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:02:12,652 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:02:13,373 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:02:13,426 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:02:13,980 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_180206_config successful
+2026-04-23 18:02:13,981 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:02:14,003 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:02:14,004 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:02:14,250 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180206_config successful
+2026-04-23 18:02:14,251 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:02:14,271 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:02:14,282 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 18:02:14,288 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:02:14,288 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:02:15,242 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:02:15,255 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:02:15,256 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:02:15,717 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180206_config successful
+2026-04-23 18:02:15,717 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:02:15,740 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:02:15,740 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:02:16,034 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:02:16,048 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_180206_config successful
+2026-04-23 18:02:16,049 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:02:16,071 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:02:16,072 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:02:17,049 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:02:17,914 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:02:18,502 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:02:18,784 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:02:19,527 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:02:20,441 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:02:20,452 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_180206_config successful
+2026-04-23 18:02:20,453 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:02:20,475 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:02:20,476 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:02:21,116 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:02:22,560 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_180206_config successful
+2026-04-23 18:02:22,561 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:02:22,582 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:02:22,582 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:02:24,012 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:02:25,262 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:02:26,074 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:02:30,491 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:02:32,597 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:03:06,010 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:03:07,871 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:03:07,871 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:03:07,872 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:03:07,873 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:03:07,873 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:03:07,873 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:03:07,873 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:03:08,734 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:03:08,797 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:03:09,484 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:03:09,571 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:03:10,183 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:03:10,297 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:03:10,951 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:03:11,021 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:03:13,221 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180307_config successful
+2026-04-23 18:03:13,221 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:03:13,243 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:03:13,243 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:03:13,360 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 18:03:13,383 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:03:13,383 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:03:14,176 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:03:14,899 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:03:15,620 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:03:16,291 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:03:18,403 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_180307_config successful
+2026-04-23 18:03:18,404 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:03:18,426 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:03:18,426 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:03:23,386 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:03:28,436 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:04:02,620 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:04:06,027 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:04:06,028 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:04:06,028 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:04:06,029 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:04:06,029 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:04:06,029 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:04:06,030 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:04:06,955 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:04:06,970 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:04:07,643 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:04:07,676 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:04:08,340 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:04:08,425 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:04:09,082 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:04:09,158 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:04:11,420 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_180406_config successful
+2026-04-23 18:04:11,427 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:04:11,444 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:04:11,454 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:04:11,466 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_180406_config successful
+2026-04-23 18:04:11,471 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:04:11,488 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:04:11,498 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:04:12,368 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:04:13,040 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:04:13,724 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:04:14,422 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:04:16,606 - ERROR - [SYSTEM] - HNI-MC03(10.10.10.3) Backup failed: Cannot transfer file 
+2026-04-23 18:04:16,618 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 18:04:21,506 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:14:18,143 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:14:19,658 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:14:19,659 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:14:19,659 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:14:19,660 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:14:19,660 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:14:19,661 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:14:19,661 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:14:20,575 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:14:20,587 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:14:21,271 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:14:21,364 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:14:21,969 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:14:22,187 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:14:22,819 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:14:22,897 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:14:24,297 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:14:24,298 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:14:24,298 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:14:24,299 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:14:24,299 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:14:24,299 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:14:24,299 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:14:25,347 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_181419_config successful
+2026-04-23 18:14:25,348 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_181419_config successful
+2026-04-23 18:14:25,348 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10)  Remote file size and backup file size is different, please check
+2026-04-23 18:14:25,348 - ERROR - [SYSTEM] - HNI-MC02(10.10.10.2)  Remote file size and backup file size is different, please check
+2026-04-23 18:14:25,432 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:14:25,432 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:14:25,433 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:14:25,433 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:14:25,950 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:14:25,970 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:14:26,331 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:14:26,657 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:14:26,696 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:14:27,015 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:14:27,376 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:14:27,419 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:14:27,736 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:14:28,125 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:14:28,140 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:14:28,458 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:14:30,400 - ERROR - [SYSTEM] - HNI-MC02(10.10.10.2) Backup failed: Cannot transfer file 
+2026-04-23 18:14:30,422 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:14:30,423 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:14:30,539 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_181424_config successful
+2026-04-23 18:14:30,539 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:14:30,562 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:14:30,562 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:14:30,807 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_181424_config successful
+2026-04-23 18:14:30,807 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:14:30,873 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:14:30,873 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:14:31,516 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:14:32,241 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:14:32,961 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:14:33,678 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:14:35,301 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_181424_config successful
+2026-04-23 18:14:35,301 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:14:35,341 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 18:14:35,441 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:14:41,664 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:14:41,664 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:14:41,981 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:14:41,981 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:15:13,012 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:15:14,703 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:15:14,704 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:15:14,704 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:15:14,705 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:15:14,705 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:15:14,705 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:15:14,706 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:15:15,625 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:15:15,653 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:15:16,294 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:15:16,322 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:15:16,970 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:15:16,998 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:15:17,934 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:15:17,953 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:15:20,102 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_181514_config successful
+2026-04-23 18:15:20,103 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:15:20,126 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:15:20,127 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:15:20,243 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_181514_config successful
+2026-04-23 18:15:20,244 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:15:20,266 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:15:20,266 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:15:21,008 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:15:21,738 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:15:22,389 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:15:23,044 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:15:25,366 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_181514_config successful
+2026-04-23 18:15:25,367 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:15:25,389 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:15:25,389 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:15:31,370 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:15:31,370 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:15:36,514 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:15:36,514 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:18:05,779 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:18:07,107 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:18:07,108 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:18:07,108 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:18:07,109 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:18:07,109 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:18:07,109 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:18:07,109 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:18:08,014 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:18:08,030 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:18:08,665 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:18:08,680 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:18:09,473 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:18:09,567 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:18:10,246 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:18:10,282 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:18:12,348 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_181807_config successful
+2026-04-23 18:18:12,348 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:18:12,371 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:18:12,372 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:18:12,540 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_181807_config successful
+2026-04-23 18:18:12,541 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:18:12,563 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:18:12,563 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:18:13,248 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:18:23,670 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:18:23,670 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:18:24,768 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:18:24,768 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:18:25,873 - ERROR - [SYSTEM] - Failed to update status of device main thread is not in main loop
+2026-04-23 18:18:25,873 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:18:48,235 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:18:50,647 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:18:50,648 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:18:50,648 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:18:50,649 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:18:50,649 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:18:50,649 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:18:50,650 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:18:51,569 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:18:51,584 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:18:52,379 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:18:52,420 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:18:53,056 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:18:53,098 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:18:53,838 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:18:53,851 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:18:55,297 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:18:55,298 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:18:55,298 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:18:55,299 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:18:55,299 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:18:55,300 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:18:55,300 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:18:56,037 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_181850_config successful
+2026-04-23 18:18:56,038 - ERROR - [SYSTEM] - HNI-MC02(10.10.10.2)  Remote file size and backup file size is different, please check
+2026-04-23 18:18:56,094 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:18:56,094 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:18:56,293 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_181850_config successful
+2026-04-23 18:18:56,294 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10)  Remote file size and backup file size is different, please check
+2026-04-23 18:18:56,339 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:18:56,340 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:18:56,737 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:18:56,867 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:18:56,983 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:18:57,462 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:18:57,542 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:18:57,657 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:18:58,287 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:18:58,415 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:18:58,494 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:18:58,988 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:18:59,117 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:18:59,169 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:19:01,315 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_181855_config successful
+2026-04-23 18:19:01,315 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:19:01,331 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 18:19:01,337 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:19:01,337 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:19:01,353 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:19:01,353 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:19:01,616 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_181855_config successful
+2026-04-23 18:19:01,616 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:19:01,672 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:19:01,672 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:19:02,299 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:19:02,952 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:19:03,657 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:19:04,233 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:19:05,630 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_181855_config successful
+2026-04-23 18:19:05,631 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:19:05,664 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:19:05,664 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:19:06,355 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:19:11,356 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:19:11,687 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:19:15,670 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:22:49,907 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:22:51,331 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:22:51,331 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:22:51,331 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:22:51,333 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:22:51,333 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:22:51,333 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:22:51,333 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:22:52,236 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:22:52,241 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 18:22:52,918 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 18:22:52,951 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 18:22:53,692 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 18:22:53,827 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 18:22:54,594 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 18:22:54,594 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 18:22:56,752 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_182251_config successful
+2026-04-23 18:22:56,753 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 18:22:56,774 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 18:22:56,774 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 18:22:56,861 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_182251_config successful
+2026-04-23 18:22:56,862 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 18:22:56,884 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 18:22:56,885 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 18:22:57,700 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 18:22:58,416 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 18:22:59,117 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 18:22:59,788 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 18:23:02,043 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_182251_config successful
+2026-04-23 18:23:02,044 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 18:23:02,065 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 18:23:02,066 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 18:23:06,906 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 18:23:12,070 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 18:31:54,982 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 18:31:56,807 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 18:31:56,808 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 18:31:56,808 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 18:31:56,810 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 18:31:56,810 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 18:31:56,810 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 18:31:56,810 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 18:31:57,692 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 18:31:57,727 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 19:06:18,375 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 19:24:56,235 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 19:24:58,819 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 19:24:58,820 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 19:24:58,820 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 19:24:58,821 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 19:24:58,821 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 19:24:58,821 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 19:24:58,821 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 19:24:59,696 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 19:24:59,742 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 19:25:00,470 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 19:25:00,479 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 19:25:01,095 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 19:25:01,245 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 19:25:01,971 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 19:25:01,980 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 19:25:04,287 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 19:25:04,309 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Stop
+2026-04-23 19:25:04,309 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Stop
+2026-04-23 19:25:04,309 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Stop
+2026-04-23 19:25:04,459 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_192458_config successful
+2026-04-23 19:25:04,459 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 19:36:03,868 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 19:36:05,425 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 19:36:05,426 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 19:36:05,426 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 19:36:05,427 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 19:36:05,427 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 19:36:05,427 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 19:36:05,427 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 19:36:06,501 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 19:36:06,545 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 19:36:07,200 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 19:36:07,424 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 19:36:07,926 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 19:36:08,097 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 19:36:08,746 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 19:36:08,848 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 19:36:11,043 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_193605_config successful
+2026-04-23 19:36:11,043 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 19:36:11,066 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 19:36:11,066 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 19:36:11,184 - INFO - [SYSTEM] - Transfer file backup\HNI-MC01_10.10.10.10\HNI-MC01_10.10.10.10_20260423_193605_config successful
+2026-04-23 19:36:11,185 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Backup successful
+2026-04-23 19:36:11,207 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 19:36:11,207 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 19:36:11,953 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 19:36:12,626 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 19:36:13,274 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 19:36:13,974 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 19:36:16,305 - ERROR - [SYSTEM] - HNI-MC03(10.10.10.3) Backup failed: Cannot transfer file 
+2026-04-23 19:36:16,327 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 19:36:16,328 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 19:36:21,219 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 19:36:26,341 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
+2026-04-23 19:38:17,832 - INFO - [SYSTEM] - Success to add: 5 device(s)
+2026-04-23 19:38:20,793 - INFO - [SYSTEM] - Start Normalizing devices list
+2026-04-23 19:38:20,793 - INFO - [SYSTEM] - Normalizing devices list successfully
+2026-04-23 19:38:20,794 - INFO - [SYSTEM] - Start to backup device 
+2026-04-23 19:38:20,794 - INFO - [SYSTEM] - Start to backup device HNI-MC01(10.10.10.10)
+2026-04-23 19:38:20,795 - INFO - [SYSTEM] - Start to backup device HNI-MC02(10.10.10.2)
+2026-04-23 19:38:20,795 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Try to connect device
+2026-04-23 19:38:20,795 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Try to connect device
+2026-04-23 19:38:21,726 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Connected
+2026-04-23 19:38:21,755 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Connected
+2026-04-23 19:38:22,415 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Write configuration successfully
+2026-04-23 19:38:22,423 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Write configuration successfully
+2026-04-23 19:38:23,139 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  SCP server is on
+2026-04-23 19:38:23,148 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  SCP server is on
+2026-04-23 19:38:23,944 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Check file size successful
+2026-04-23 19:38:23,944 - INFO - [SYSTEM] - HNI-MC01(10.10.10.10)  Check file size successful
+2026-04-23 19:38:26,245 - INFO - [SYSTEM] - backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_193820_config_{'file_exists': True, 'file_transferred': True, 'file_verified': True}
+2026-04-23 19:38:26,245 - INFO - [SYSTEM] - Transfer file backup\HNI-MC02_10.10.10.2\HNI-MC02_10.10.10.2_20260423_193820_config successful
+2026-04-23 19:38:26,245 - INFO - [SYSTEM] - HNI-MC02(10.10.10.2)  Backup successful
+2026-04-23 19:38:26,267 - INFO - [SYSTEM] - Start to backup device HNI-MC03(10.10.10.3)
+2026-04-23 19:38:26,267 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Try to connect device
+2026-04-23 19:38:26,496 - ERROR - [SYSTEM] - HNI-MC01(10.10.10.10) Backup failed: Cannot transfer file 
+2026-04-23 19:38:26,519 - INFO - [SYSTEM] - Start to backup device HNI-MC04(10.10.10.4)
+2026-04-23 19:38:26,519 - INFO - [SYSTEM] - HNI-MC04(10.10.10.4)  Try to connect device
+2026-04-23 19:38:27,176 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Connected
+2026-04-23 19:38:27,852 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Write configuration successfully
+2026-04-23 19:38:28,553 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  SCP server is on
+2026-04-23 19:38:29,217 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Check file size successful
+2026-04-23 19:38:31,385 - INFO - [SYSTEM] - backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_193820_config_{'file_exists': True, 'file_transferred': True, 'file_verified': True}
+2026-04-23 19:38:31,385 - INFO - [SYSTEM] - Transfer file backup\HNI-MC03_10.10.10.3\HNI-MC03_10.10.10.3_20260423_193820_config successful
+2026-04-23 19:38:31,385 - INFO - [SYSTEM] - HNI-MC03(10.10.10.3)  Backup successful
+2026-04-23 19:38:31,406 - INFO - [SYSTEM] - Start to backup device HNI-MC05(10.10.10.5)
+2026-04-23 19:38:31,407 - INFO - [SYSTEM] - HNI-MC05(10.10.10.5)  Try to connect device
+2026-04-23 19:38:36,535 - ERROR - [SYSTEM] - HNI-MC04(10.10.10.4) Backup failed: Connection timed out
+2026-04-23 19:38:41,420 - ERROR - [SYSTEM] - HNI-MC05(10.10.10.5) Backup failed: Connection timed out
